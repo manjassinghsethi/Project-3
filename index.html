@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Novanoid - Simple & Minimal</title>
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css">
+</head>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<body>
+  <!-- Header -->
+  <header>
+    <nav class="container">
+      <div class="logo">
+        <img id="logo" src="images/logo.png" alt="logo">
+      </div>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#about">Works</a></li>
+        <li><a href="#portfolio">Services</a></li>
+        <li><a href="#contact">Team</a></li>
+        <li><a href="#contact">Prices</a></li>
+        <li><a href="#contact">Blog</a></li>
+        <li><a href="#contact">Contacts</a></li>
+      </ul>
+      <div class="mobile-menu" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content animate-in">
+      <h1>
+        <div class="text-carousel">
+          <div class="carousel-text active">NOVANOID</div>
+          <div class="carousel-text">MINIMALISM</div>
+          <div class="carousel-text">CREATIVE</div>
+        </div>
+      </h1>
+      <p>simple minimal.</p>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="features">
+        <div class="feature">
+          <h3> <i class="fa fa-leaf" aria-hidden="true"></i> &nbsp;CLEAN THEMES</h3>
+          <p>Nulla fringilla urna ac urna volutpat, quis congue massa dignissim. Suspendisse quis orci id dolor vehicula
+            porta quis in dolor. Phasellus volutpat metus.</p>
+        </div>
+        <div class="feature">
+          <h3> <i class="fa fa-desktop" aria-hidden="true"></i> &nbsp; FULLY RESPONSIVE</h3>
+          <p>Ut magna diam, placerat ac diam et, ornare volutpat libero. Curabitur erat nisl, sollicitudin sit amet
+            rhoncus interdum, adipiscing aliquet est.</p>
+        </div>
+        <div class="feature">
+          <h3><i class="fa fa-eye" aria-hidden="true"></i> &nbsp; PIXELS PERFECT</h3>
+          <p>Phasellus eget massa quam. Cras mi purus, accumsan id pretium sed, faucibus quis diam. Maecenas aliquet,
+            lacus a porttitor porta, sapien.</p>
+        </div>
+        <div class="feature">
+          <h3><i class="fa fa-font" aria-hidden="true"></i> &nbsp; GOOGLE FONTS</h3>
+          <p>Etiam sollicitudin tempus quam, at lacinia urna rutrum sed. Integer quis arcu quis metus sagittis feugiat.
+            Nulla facilisi. Integer molestie nec justo in convallis.</p>
+        </div>
+        <div class="feature">
+          <h3><i class="fa fa-code-fork" aria-hidden="true"></i> &nbsp; STRUCTURED CODE</h3>
+          <p>Suspendisse nec lacus id urna mollis convallis. Sed risus massa, sodales sed porta eu, elementum ac magna.
+            Phasellus et suscipit ipsum.</p>
+        </div>
+        <div class="feature">
+          <h3><i class="fa fa-lightbulb-o" aria-hidden="true"></i> &nbsp; CREATIVE IDEAS</h3>
+          <p>Aenean luctus, nisl et congue commodo, ligula neque fringilla lorem, quis vehicula est leo et tortor. Cum
+            sociis natoque penatibus et magnis dis.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio" class="portfolio">
+    <div class="container">
+      <h2 class="section-title">Our Work</h2>
+      <span></span>
+      <p class="section-subtitle">Praesent lacinia sem sed risus consectetur, et volutpat nulla bibendum.</p>
+
+      <div class="filter">
+        <a href="#all" class="active">ALL</a>
+        <a href="#travel">Travel</a>
+        <a href="#road">Road</a>
+        <a href="#mountains">Mountains</a>
+        <a href="#nature">Nature</a>
+      </div>
+      <div class="portfolio-grid">
+        <div class="portfolio-item travel"> <a href="#"> <img src="images/work-1.jpg">
+            <div class="overlay">
+              <h3>Title</h3> <span></span>
+            </div>
+          </a> </div>
+        <div class="portfolio-item road mountains"> <a href="#"> <img src="images/work-2.jpg">
+            <div class="overlay">
+              <h3>Title</h3> <span></span>
+            </div>
+          </a> </div>
+        <div class="portfolio-item travel mountains"> <a href="#"> <img src="images/work-3.jpg">
+            <div class="overlay">
+              <h3>Title</h3> <span></span>
+            </div>
+          </a> </div>
+        <div class="portfolio-item road nature"> <a href="#"> <img src="images/work-4.jpg">
+            <div class="overlay">
+              <h3>Title</h3> <span></span>
+            </div>
+          </a> </div>
+        <div class="portfolio-item travel mountains"> <a href="#"> <img src="images/work-5.jpg">
+            <div class="overlay">
+              <h3>Title</h3> <span></span>
+            </div>
+          </a> </div>
+        <div class="portfolio-item mountains nature"> <a href="#"> <img src="images/work-6.jpg">
+            <div class="overlay">
+              <h3>Title</h3> <span></span>
+            </div>
+          </a> </div>
+        <div class="portfolio-item road nature"> <a href="#"> <img src="images/work-7.jpg">
+            <div class="overlay">
+              <h3>Title</h3> <span></span>
+            </div>
+          </a> </div>
+        <div class="portfolio-item mountains nature"> <a href="#"> <img src="images/work-8.jpg">
+            <div class="overlay">
+              <h3>Title</h3> <span></span>
+            </div>
+          </a> </div>
+        <div class="portfolio-item travel road"> <a href="#"> <img src="images/work-9.jpg">
+            <div class="overlay">
+              <h3>Title</h3> <span></span>
+            </div>
+          </a> </div>
+      </div>
+    </div>
+  </section><br><br><br>
+
+  <section id="services" class="services">
+    <h2 class="services-title">OUR SERVICES</h2>
+    <span></span>
+    <p class="services-subtitle">Praesent lacinia sem sed risus consectetur, et volutpat nulla bibendum.</p>
+    <div class="services-container">
+      <div class="services-features">
+        <div class="services-feature">
+          <i class="fa fa-user" aria-hidden="true"></i>
+          <h3>GET CLIENT</h3>
+          <span></span>
+          <p>Fusce varius pharetra nulla, eget porttitor orci. Nulla facilisi. Quisque pharetra enim nulla, a laoreet
+            dolor malesuada ac. Donec at ipsum eu ante pellentesque.</p>
+        </div>
+        <div class="services-feature">
+          <i class="fa fa-cog"></i>
+          <h3>EXECUTE ORDER</h3>
+          <span></span>
+          <p>Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Vivamus blandit
+            dolor sit amet eros aliquam suscipit.</p>
+        </div>
+        <div class="services-feature">
+          <i class="fa fa-thumbs-o-up"></i>
+          <h3>ENJOY RESULT</h3>
+          <span></span>
+          <p>Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Vivamus blandit
+            dolor sit amet eros aliquam suscipit.</p>
+        </div>
+        <div class="services-feature">
+          <i class="fa fa-eye"></i>
+          <h3>PIXELS PERFECT</h3>
+          <span></span>
+          <p>Fusce varius pharetra nulla, eget porttitor orci. Nulla facilisi. Quisque pharetra enim nulla, a laoreet
+            dolor malesuada ac. Donec at ipsum eu ante pellentesque.</p>
+        </div>
+        <div class="services-feature">
+          <i class="fa fa-flask"></i>
+          <h3>LABORATORY TESTS</h3>
+          <span></span>
+          <p>Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Vivamus blandit
+            dolor sit amet eros aliquam suscipit.</p>
+        </div>
+        <div class="services-feature">
+          <i class="fa fa-comments-o"></i>
+          <h3>BIG COMMUNITY</h3>
+          <span></span>
+          <p>Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Vivamus blandit
+            dolor sit amet eros aliquam suscipit.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="col_sm1 bg_img1">
+    <div class="top">
+      <p>WE <i class="fa fa-heart-o"></i> PARALLAX BACKGROUNDS.</p>
+      <h4>Ut consectetur eros vitae mi imperdiet, nec ullamcorper risus dignissim. Fusce ac
+        consectetur ligula, ut luctus tellus. Nulla in orci pharetra, placerat magna nec, pretium.</h4>
+      <br><br>
+      <div class="btn-read">
+        <a href="#" class="read"><i class="fa fa-eye"></i>&nbsp;&nbsp;READ MORE</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio-team" class="portfolio-team">
+    <div class="container">
+      <h2 class="section-title">OUR TEAM</h2>
+      <span></span>
+      <p class="section-subtitle">Praesent lacinia sem sed risus consectetur, et volutpat nulla bibendum.</p>
+
+      <div class="portfolio-grid">
+        <div class="portfolio-read travel nature">
+          <img src="../9th/images/member-1.jpg">
+          <div class="overlay">
+            <h3>Title</h3>
+            <span></span>
+          </div>
+        </div>
+        <div class="portfolio-read road mountains">
+          <img src="../9th/images/member-1.jpg">
+          <div class="overlay">
+            <h3>Title</h3>
+            <span></span>
+          </div>
+        </div>
+        <div class="portfolio-item road nature">
+          <img src="../9th/images/member-1.jpg">
+          <div class="overlay">
+            <h3>Title</h3>
+            <span></span>
+          </div>
+        </div>
+        <div class="portfolio-item road nature">
+          <img src="../9th/images/member-1.jpg">
+          <div class="overlay">
+            <h3>Title</h3>
+            <span></span>
+          </div>
+        </div>
+        <div class="portfolio-item travel mountains">
+          <img src="../9th/images/member-1.jpg">
+          <div class="overlay">
+            <h3>Title</h3>
+            <span></span>
+          </div>
+        </div>
+        <div class="portfolio-item mountains nature">
+          <img src="../9th/images/member-1.jpg">
+          <div class="overlay">
+            <h3>Title</h3>
+            <span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2 class="section-title">Get In Touch</h2>
+      <p class="section-subtitle">Ready to start your next project? We'd love to hear from you.</p>
+
+      <form class="contact-form">
+        <div class="form-group">
+          <input type="text" placeholder="Your Name" required>
+        </div>
+        <div class="form-group">
+          <input type="email" placeholder="Your Email" required>
+        </div>
+        <div class="form-group">
+          <textarea placeholder="Your Message" required></textarea>
+        </div>
+        <div class="form-group">
+          <button type="submit" class="btn">Send Message</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="social-links">
+        <a href="#">📘</a>
+        <a href="#">🐦</a>
+        <a href="#">📷</a>
+        <a href="#">💼</a>
+      </div>
+      <p>&copy; 2025 Novanoid. All rights reserved.</p>
+    </div>
+  </footer>
+  <script>
+
+    const observer = new IntersectionObserver(function (entries) {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('animate-in');
+        }
+      });
+    }, observerOptions);
+
+    // Observe all sections
+    document.querySelectorAll('section').forEach(section => {
+      observer.observe(section);
+    });
+
+    // Form submission
+    document.querySelector('.contact-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      alert('Thank you for your message! We\'ll get back to you soon.');
+      this.reset();
+    });
+  </script>
+  <script>
+    window.addEventListener('scroll', function () {
+      const logoImg = document.getElementById('logo');
+      const header = document.querySelector("header");
+
+      if (window.scrollY > 100) {
+        // When scrolled past 100px, show the hover/dark logo
+        logoImg.src = 'images/logo-hover.png';
+        header.classList.add("scrolled");
+      } else {
+        // At top, show original logo
+        logoImg.src = 'images/logo.png';
+        header.classList.remove("scrolled");
+      }
+    });
+  </script>
+
+  <script>
+    $(document).ready(function () {
+      $('.filter a').click(function (e) {
+        e.preventDefault();
+
+        var category = $(this).attr('href').substr(1); // remove #
+        $('.filter a').removeClass('active');
+        $(this).addClass('active');
+
+        if (category === 'all') {
+          $('.portfolio-item').fadeIn(400);
+        } else {
+          $('.portfolio-item').hide();
+          $('.' + category).fadeIn(400);
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

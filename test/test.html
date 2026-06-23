@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="test.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+  <div class="filter">
+    <a href="#all" class="active">ALL</a>
+    <a href="#cats">CATS</a>
+    <a href="#dogs">DOGS</a>
+    <a href="#cthulhu">DARK LORD</a>
+  </div>
+  <div class="portfolio">
+    <div class="item cats">
+      <img src="https://pbs.twimg.com/media/CcFXoDrWIAExSQP.jpg" alt="Cat">
+    </div>
+    <div class="item cthulhu">
+      <img src="https://pbs.twimg.com/media/Bx9TJWsCIAA3G65.jpg" alt="Cthulhu">
+    </div>
+    <div class="item cats">
+      <img src="https://pbs.twimg.com/media/CcFXoDrWIAExSQP.jpg" alt="Cat">
+    </div>
+    <div class="item cats">
+      <img src="https://pbs.twimg.com/media/CcFXoDrWIAExSQP.jpg" alt="Cat">
+    </div>
+    <div class="item dogs">
+      <img src="https://pbs.twimg.com/media/Cb4Ij6WWwAA9zp2.png" alt="Dog">
+    </div>
+    <div class="item dogs">
+      <img src="https://pbs.twimg.com/media/Cb4Ij6WWwAA9zp2.png" alt="Dog">
+    </div>
+    <div class="item cthulhu">
+      <img src="https://pbs.twimg.com/media/Bx9TJWsCIAA3G65.jpg" alt="Cthulhu">
+    </div>
+    <div class="item dogs">
+      <img src="https://pbs.twimg.com/media/Cb4Ij6WWwAA9zp2.png" alt="Dog">
+    </div>
+    <div class="item cthulhu">
+      <img src="https://pbs.twimg.com/media/Bx9TJWsCIAA3G65.jpg" alt="Cthulhu">
+    </div>
+  </div>
+
+  <script>
+    $(document).ready(function () {
+      $('.filter a').click(function (e) {
+        e.preventDefault();
+        var a = $(this).attr('href').substr(1);
+        $('.filter a').removeClass('active');
+        $(this).addClass('active');
+        $('.item').each(function () {
+          if (!$(this).hasClass(a) && a !== 'all') {
+            $(this).addClass('hide');
+          } else {
+            $(this).removeClass('hide');
+          }
+        });
+      });
+
+      // Show all items on page load
+      $('.item').removeClass('hide');
+    });
+  </script>
+
+</html>
